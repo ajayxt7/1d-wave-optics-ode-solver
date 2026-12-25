@@ -1,0 +1,21 @@
+GITHUB UPLOAD GUIDE
+
+1. Extract the ZIP file.
+2. On GitHub, create an empty repository named 1d-wave-optics-ode-solver.
+3. Description: Python-based 1D Fresnel diffraction simulation and fourth-order
+   Runge-Kutta numerical ODE solver for computational physics.
+4. In a terminal, open the extracted folder and run:
+
+   git init
+   git add .
+   git commit -m "Add wave optics and ODE solver project"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/1d-wave-optics-ode-solver.git
+   git push -u origin main
+
+5. Suggested topics: python, computational-physics, wave-optics,
+   fresnel-diffraction, numerical-methods, runge-kutta, scientific-computing,
+   applied-physics
+
+Generated plots and CSV files are ignored by Git. Describe this as a personal
+simulation project, not as laboratory or employer work.
